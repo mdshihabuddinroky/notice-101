@@ -81,4 +81,6 @@ Screen recording (23 s): [docs/recording.mp4](docs/recording.mp4)
 
 `flutter analyze` is clean, code is formatted, and all 52 tests pass (`fvm flutter test`).
 
+## AI usage log
 
+I used Claude Code to plan, write, review and test this app. My prompts are listed one by one in [docs/PROMPTS.md](docs/PROMPTS.md).
